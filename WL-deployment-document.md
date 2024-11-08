@@ -85,7 +85,7 @@ npm run ic-env:prod
 * **Deploy play_record**
 
 ```bash
-./deploy-play.sh
+./deploy-record.sh
 ```
 
 * **Deploy ProjectL_backend**  
