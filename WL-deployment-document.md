@@ -23,7 +23,19 @@
 git clone https://github.com/WL-fun/WL-Private.git
 ```
 ### 2. Environment switch
-* Development environment
+* **Local** environment  
+
+```bash
+# start local ic environment
+dfx start --background
+# Install npm dependencies
+npm install
+# Switch ic release environment to development environment
+npm run ic-env:local
+```
+
+
+* **Development** environment  
 
 ```bash
 # Switch to develop branch
@@ -36,7 +48,7 @@ npm install
 npm run ic-env:dev
 ```
 
-* Test environment
+* **Test** environment
 
 ```bash
 # Switch to test branch
@@ -49,7 +61,7 @@ npm install
 npm run ic-env:test
 ```
 
-* Production environment
+* **Production** environment
 
 ```bash
 # Switch to main branch
@@ -64,25 +76,25 @@ npm run ic-env:prod
 
 ### 3. Compile and deploy
 
-* **deploy pay_center**
+* **Deploy pay_center**
 
 ```bash
 ./deploy-pay.sh
 ```
 
-* **deploy play_record**
+* **Deploy play_record**
 
 ```bash
 ./deploy-play.sh
 ```
 
-* **deploy ProjectL_backend**  
+* **Deploy ProjectL_backend**  
 
 ```bash 
 ./deploy-backend.sh 
 ``` 
 
-* **deploy ProjectL_frontend** 
+* **Deploy ProjectL_frontend** 
 
 ```bash 
 ./deploy-frontend.sh
