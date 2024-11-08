@@ -59,7 +59,7 @@ git pull -r
 # Install npm dependencies
 npm install
 # Switch ic release environment to production environment
-npm run ic-env:main
+npm run ic-env:prod
 ```
 
 ### 3. Compile and deploy
@@ -67,28 +67,37 @@ npm run ic-env:main
 * **deploy pay_center**
 
 ```bash
-dfx deploy pay_center --network ic
+./deploy-pay.sh
 ```
 
 * **deploy play_record**
 
 ```bash
-dfx deploy play_record --network ic
+./deploy-play.sh
 ```
 
 * **deploy ProjectL_backend**  
 
 ```bash 
-dfx deploy ProjectL_backend --network ic 
+./deploy-backend.sh 
 ``` 
 
 * **deploy ProjectL_frontend** 
 
 ```bash 
-dfx generate pay_center 
-dfx generate play_record 
-dfx generate ProjectL_backend 
-dfx build ProjectL_frontend --network ic 
-dfx canister install ProjectL_frontend --network ic -m upgrade
+./deploy-frontend.sh
 ```
+
+* **Deploy all backend canisters**  
+
+```bash 
+./deploy-services.sh
+```
+
+* **Deploy all canisters**  
+
+```bash 
+./deploy-all.sh
+```
+
 
