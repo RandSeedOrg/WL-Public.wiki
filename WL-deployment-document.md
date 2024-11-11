@@ -13,9 +13,11 @@
 | Production | Provide services to customers | https://worldlottery.fun <br/> https://www.worldlottery.fun | main | npm run ic-env:prod |
 
 ## Pre-environment preparation
-* **ic command line tool installation:** Refer to the official website tutorial [https://internetcomputer.org/docs/current/developer-docs/getting-started/install/](https://internetcomputer.org/docs/current/developer-docs/getting-started/install/)
+* **ic command line tool installation:**   
+Refer to the official website tutorial [https://internetcomputer.org/docs/current/developer-docs/getting-started/install/](https://internetcomputer.org/docs/current/developer-docs/getting-started/install/)
 
-* **nodejs environment installation:** Refer to the official website tutorial [https://nodejs.org/zh-cn/download/package-manager](https://nodejs.org/zh-cn/download/package-manager)
+* **NodeJS environment installation:**   
+Refer to the official website tutorial [https://nodejs.org/zh-cn/download/package-manager](https://nodejs.org/zh-cn/download/package-manager)
 
 * **Install ic-mops**
 ```bash
