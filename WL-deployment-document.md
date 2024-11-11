@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | Development | For R&D joint debugging and technical verification | https://dev.worldlottery.fun | develop | npm run ic-env:dev |
 | Testing | For testing and UI acceptance | https://test.worldlottery.fun | test | npm run ic-env:test |
-| Production | Provide services to customers | https://worldlottery.fun | main | npm run ic-env:prod |
+| Production | Provide services to customers | https://worldlottery.fun <br/> https://www.worldlottery.fun | main | npm run ic-env:prod |
 
 ## Pre-environment preparation
 * **ic command line tool installation:** Refer to the official website tutorial [https://internetcomputer.org/docs/current/developer-docs/getting-started/install/](https://internetcomputer.org/docs/current/developer-docs/getting-started/install/)
