@@ -27,11 +27,13 @@ npm i -g ic-mops
 
 ## Deployment process
 
-### 1. Code pull
+### 1. Code pull & environment 
 ```bash
 git clone https://github.com/WL-fun/WL-Private.git
 ```
+
 ### 2. Environment switch
+
 * **Local** environment  
 
 ```bash
@@ -47,8 +49,8 @@ npm run ic-env:local
 * **Development** environment  
 
 ```bash
-# Switch to develop branch
-git checkout develop
+# Switch to some version branch
+git checkout vx.x.x
 # Pull the latest remote code
 git pull -r
 # Install npm dependencies
@@ -83,42 +85,78 @@ npm install
 npm run ic-env:prod
 ```
 
-### 3. Compile and deploy
+### 3. Compile and deploy  
 
-* **Deploy pay_center**
+#### 3.1 Admin Platform  
+
+* Admin（Core control for WLMC）
+
+```bash
+./deploy-admin.sh
+```
+
+* Admin App（Frontend for WLMC）
+
+```bash
+./deploy-admin-app.sh
+```
+
+#### 3.2 User and Account Related Modules  
+
+* User Center
+
+```bash
+./deploy-user.sh
+```
+
+* Account Center（formerly Payment Center, now running in parallel, will be replaced later）
+
+```bash
+./deploy-account.sh
+```
+
+* Payment Center
 
 ```bash
 ./deploy-pay.sh
 ```
 
-* **Deploy play_record**
+#### 3.3 Product and Game Related Modules
 
-```bash
-./deploy-record.sh
-```
-
-* **Deploy ProjectL_backend**  
+* Product Management
 
 ```bash 
-./deploy-backend.sh 
+./deploy-product-manager.sh 
+```
+
+* Lucky Nickel  
+
+```bash 
+./deploy-instant-win.sh 
 ``` 
 
-* **Deploy ProjectL_frontend** 
+* Quick Quid  
 
 ```bash 
-./deploy-frontend.sh
-```
+./deploy-instant-win.sh 
+``` 
 
-* **Deploy all backend canisters**  
+#### 3.4 Community Governance and Asset Management
 
-```bash 
-./deploy-services.sh
-```
-
-* **Deploy all canisters**  
+* Assets DAO  
 
 ```bash 
-./deploy-all.sh
+./deploy-assets-management.sh 
+``` 
+
+* Staking  
+
+```bash 
+./deploy-staking.sh 
+``` 
+
+#### 3.5 User Frontend
+
+```bash 
+./deploy-frontend.sh 
 ```
-
-
