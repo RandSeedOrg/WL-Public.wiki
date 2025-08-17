@@ -24,27 +24,55 @@ Refer to the official website tutorial [https://nodejs.org/zh-cn/download/packag
 npm i -g ic-mops
 ```
 
+## Local Development
+
+### 1. Pull code and initialize environment
+```bash
+git clone https://github.com/WL-fun/WL-Private.git
+
+cd WL-Private && npm install
+```
+
+### 2. Initialize nns-local user and switch to nns-local user
+
+```bash
+chmod +x ./nns-local-init.sh && ./nns-local-init.sh
+
+dfx identity use nns-local
+```
+
+### 3. Local runtime
+
+```bash
+# Start local runtime environment
+npm run deploy:local
+
+# Start local frontend
+npm run start
+# Start local admin frontend
+npm run admin:start
+```
+
+### 4. Admin configuration
+
+* Step 1:
+Open the admin configuration page [http://localhost:5173/](http://localhost:5173/), click the `Login` button, log in using II, then check the principal id in the upper right corner.
+
+* Step 2: Add admin canister control permissions to the currently logged-in user
+```
+dfx canister update-settings --add-controller <principal id from upper right corner> admin
+```
+
+* Step 3: Refresh the admin page
+
+* Step 4: After refreshing, you can see the System menu, and you can grant yourself more user permissions through the graphical interface
+
+> Feel free to add more steps
+
 
 ## Deployment process
 
-### 1. Code pull & environment 
-```bash
-git clone https://github.com/WL-fun/WL-Private.git
-```
-
-### 2. Environment switch
-
-* **Local** environment  
-
-```bash
-# start local ic environment
-dfx start --background
-# Install npm dependencies
-npm install
-# Switch ic release environment to development environment
-npm run ic-env:local
-```
-
+### 1. Environment switch
 
 * **Development** environment  
 
@@ -85,9 +113,9 @@ npm install
 npm run ic-env:prod
 ```
 
-### 3. Compile and deploy  
+### 2. Compile and deploy  
 
-#### 3.1 Admin Platform  
+#### 1. Admin Platform  
 
 * Admin（Core control for WLMC）
 
@@ -101,7 +129,7 @@ npm run ic-env:prod
 ./deploy-admin-app.sh
 ```
 
-#### 3.2 User and Account Related Modules  
+#### 2. User and Account Related Modules  
 
 * User Center
 
@@ -121,7 +149,7 @@ npm run ic-env:prod
 ./deploy-pay.sh
 ```
 
-#### 3.3 Product and Game Related Modules
+#### 3. Product and Game Related Modules
 
 * Product Management
 
@@ -141,7 +169,7 @@ npm run ic-env:prod
 ./deploy-instant-win.sh 
 ``` 
 
-#### 3.4 Community Governance and Asset Management
+#### 4. Community Governance and Asset Management
 
 * Assets DAO  
 
@@ -155,8 +183,7 @@ npm run ic-env:prod
 ./deploy-staking.sh 
 ``` 
 
-#### 3.5 User Frontend
+#### 5. User Frontend
 
 ```bash 
-./deploy-frontend.sh 
-```
+./deploy-user.sh
